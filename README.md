@@ -18,5 +18,4 @@ Permission to write files to the Downloads folder
 
 Installation permissions are only required if the .NET Desktop Runtime is not already installed.
 
-
-If you have any suggestions please do reach out
+<img width="498" height="547" alt="image" src="https://github.com/user-attachments/assets/8bf8d3c4-f303-4411-878f-3cd9f2738c30" />
